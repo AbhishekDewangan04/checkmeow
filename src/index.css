@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 10% 8%;
+    --foreground: 0 0% 100%;
+    --card: 40 8% 14%;
+    --card-foreground: 0 0% 100%;
+    --popover: 40 8% 14%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 22 83% 51%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 40 6% 18%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 40 6% 18%;
+    --muted-foreground: 40 4% 62%;
+    --accent: 40 6% 18%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 40 6% 21%;
+    --input: 40 10% 7%;
+    --ring: 22 83% 51%;
+    --header: 40 8% 14%;
+    --blue: 210 80% 56%;
+    --track: 40 4% 24%;
+    --radius: 0.5rem;
+    --font-heading: Roboto, ui-sans-serif, system-ui, sans-serif;
+    --font-body: Roboto, ui-sans-serif, system-ui, sans-serif;
+    --font-display: Roboto, ui-sans-serif, system-ui, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  .light {
+    --background: 40 12% 96%;
+    --foreground: 0 0% 13%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 13%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 13%;
+    --secondary: 40 10% 93%;
+    --secondary-foreground: 0 0% 13%;
+    --muted: 40 10% 93%;
+    --muted-foreground: 0 0% 55%;
+    --accent: 40 10% 93%;
+    --accent-foreground: 0 0% 13%;
+    --border: 0 0% 87%;
+    --input: 0 0% 98%;
+    --header: 0 0% 100%;
+    --blue: 212 78% 43%;
+    --track: 0 0% 87%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+}
+
+.piece {
+  font-family: "Noto Sans Symbols 2", "Segoe UI Symbol", "DejaVu Sans", sans-serif;
+  line-height: 1;
+  user-select: none;
+  -webkit-text-stroke: 0.6px rgba(0, 0, 0, 0.9);
+  filter: drop-shadow(0 1px 0 rgba(0, 0, 0, 0.45));
+}
